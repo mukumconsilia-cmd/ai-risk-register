@@ -10,6 +10,9 @@ An AI risk register for a consulting firm that builds and uses AI systems. It id
 | --- | --- |
 | `risk-register.csv` | The full register: 17 risks × 23 fields (viewable as a table on GitHub) |
 | `T-and-A-AI-Risk-Register.xlsx` | The working spreadsheet with formulas, dropdowns, color coding, a summary dashboard and the scoring key |
+| [`docs/risk-assessment.md`](docs/risk-assessment.md) | The full AI risk assessment: scope, methodology, top risks, controls, owners, residual risk, framework alignment and recommendations |
+
+> **Read the full assessment:** [AI Risk Assessment for T and A Technology LLC](docs/risk-assessment.md) turns this register into a written report, aligned to NIST AI RMF and ISO/IEC 42001, with prioritized recommendations.
 
 ## Scenario
 
